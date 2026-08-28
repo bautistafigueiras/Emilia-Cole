@@ -1,0 +1,26 @@
+li {
+    list-style-type: none;
+}
+
+a {
+    color: gray;
+    text-decoration: none;
+}
+
+.tituloHome {
+    background-color: rgba(224, 224, 224, 0.469);
+    font-family: "Raleway", sans-serif;
+    font-size: 50px;
+}
+
+.bodyHome {
+    background-image: url(../img/home.jpg);
+    background-position: right;
+    background-repeat: no-repeat;
+    background-size: 75% 100vh;
+}
+
+.h2home {
+    font-family: "Work Sans", sans-serif;
+    font-weight: normal;
+}
