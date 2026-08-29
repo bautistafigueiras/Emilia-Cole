@@ -1,3 +1,11 @@
+* {
+  font-family: "Open Sans", sans-serif;  
+}
+
+body {
+    margin-left: 1;
+    margin-right: 0;
+}
 li {
     list-style-type: none;
 }
@@ -8,7 +16,7 @@ a {
 }
 
 .tituloHome {
-    background-color: rgba(224, 224, 224, 0.469);
+    background-color: rgba(255, 255, 255, 0.493);
     font-family: "Raleway", sans-serif;
     font-size: 50px;
 }
@@ -23,4 +31,42 @@ a {
 .h2home {
     font-family: "Work Sans", sans-serif;
     font-weight: normal;
+}
+
+.h3about {
+    font-weight: normal;
+    font-family: "Open Sans", sans-serif;
+    color: rgb(91, 168, 145);
+    background-color: rgba(255, 255, 255, 0.484);
+    font-size: 30px;
+}
+
+.pAbout {
+    color: rgb(91, 168, 145);
+    font-size: 15px;
+}
+
+.h2About {
+    font-family: "Work Sans", sans-serif;
+    font-weight: normal;
+    font-size: 40px;
+}
+
+.bodyAbout {
+    background-image: url(../img/about.jpg);
+    background-position: right;
+    background-repeat: no-repeat;
+    background-size: 75% 100vh;
+}
+
+h2 {
+    font-size: 40px;
+}
+
+.pContact {
+    color: rgb(91, 168, 145);
+}
+
+.liMusic{
+    list-style-type: decimal-leading-zero;
 }
